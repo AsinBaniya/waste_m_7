@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "spunky-yellow-churros",
+    "slug": "snack-d508f50a-b96f-4288-848c-4899f224f2de",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+      "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+    }
+  }
+}
